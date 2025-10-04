@@ -1,0 +1,331 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/index.html
+Subject: =?utf-8?Q?Bhoomika=20G=20R=20=E2=80=94=20Portfolio?=
+Date: Sat, 4 Oct 2025 13:29:57 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--F56fhs5aMN7hLvecZHMsfbNaAmSer17Hagh15baTqZ----"
+
+
+------MultipartBoundary--F56fhs5aMN7hLvecZHMsfbNaAmSer17Hagh15baTqZ----
+Content-Type: text/html
+Content-ID: <frame-268026CCE4482B260393188C90875070@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-21019e32-4d4a-433a-88ec-46e62c74528f@mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>Bhoomika G R =E2=80=94 Portfolio</title>
+  <link href=3D"https://fonts.googleapis.com/css2?family=3DInter:wght@400;6=
+00;700&amp;display=3Dswap" rel=3D"stylesheet">
+ =20
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Bhoomika G R</h1>
+    <p>Python Developer | QA Tester | SQL Learner</p>
+    <p>
+      <a href=3D"https://www.linkedin.com/in/bhoomika-g-r-85378b284" target=
+=3D"_blank" style=3D"color:white;">LinkedIn</a> |=20
+      <a href=3D"https://github.com/bhoomikagrgowda" target=3D"_blank" styl=
+e=3D"color:white;">GitHub</a>
+    </p>
+  </header>
+
+  <nav>
+    <a href=3D"http://127.0.0.1:5500/index.html#about">About</a>
+    <a href=3D"http://127.0.0.1:5500/index.html#skills">Skills</a>
+    <a href=3D"http://127.0.0.1:5500/index.html#projects">Projects</a>
+    <a href=3D"http://127.0.0.1:5500/index.html#education">Education</a>
+    <a href=3D"http://127.0.0.1:5500/index.html#contact">Contact</a>
+  </nav>
+
+  <div class=3D"container">
+
+    <!-- ABOUT -->
+    <section id=3D"about">
+      <h2>About Me</h2>
+      <div class=3D"card">
+        <p>Hello! I am <strong>Bhoomika G R</strong>, an MCA graduate from =
+Krupanidhi Group of Management (2024) and a BSc graduate from Kuvempu Unive=
+rsity.=20
+        I am passionate about Python programming, QA testing, SQL, cloud, a=
+nd web development. I enjoy solving real-world problems with code and creat=
+ing projects that demonstrate my skills. My strengths include time manageme=
+nt, quick learning, and adaptability.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id=3D"skills">
+      <h2>Skills</h2>
+      <ul class=3D"skills">
+        <li>Python</li>
+        <li>SQL</li>
+        <li>QA Testing</li>
+        <li>Web Development</li>
+        <li>Git</li>
+        <li>Pandas</li>
+        <li>Scikit-learn</li>
+        <li>Selenium</li>
+        <li>Cloud</li>
+        <li>AWS</li>
+        <li>Django</li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id=3D"projects">
+      <h2>Projects</h2>
+      <div class=3D"projects">
+        <div class=3D"card">
+          <h3>Leaf Disease Detection Using ML</h3>
+          <p>Built a machine learning application to identify and classify =
+plant leaf diseases using image data. Improves agricultural outcomes by ena=
+bling early disease detection.</p>
+          <p class=3D"project-tools">Tools: Python, Flask, HTML, CSS, CNN, =
+KNN</p>
+        </div>
+        <div class=3D"card">
+          <h3>Forest Fire Prediction (ML)</h3>
+          <p>Developed a system to predict forest fires using temperature, =
+humidity, wind speed, DMC, FMC, and ISI data.</p>
+          <p class=3D"project-tools">Tools: Python, Flask, HTML, CSS, ML Al=
+gorithms</p>
+          <a href=3D"https://github.com/bhoomikagrgowda/ForestFIRE.git" tar=
+get=3D"_blank">View on GitHub</a>
+        </div>
+        <div class=3D"card">
+          <h3>Wind Power Generation Forecasting</h3>
+          <p>Implemented a forecasting model for wind power generation usin=
+g weather attributes, integrated with a web interface for visualization.</p=
+>
+          <p class=3D"project-tools">Tools: Python, Flask, Pandas, Pickle, =
+SQL, HTML, CSS, ML Algorithms</p>
+          <a href=3D"https://github.com/bhoomikagrgowda/windpowergeneration=
+dataforecasting.git" target=3D"_blank">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id=3D"education">
+      <h2>Education</h2>
+      <div class=3D"card">
+        <p><strong>MCA</strong> =E2=80=94 Krupanidhi Group of Management, 2=
+024</p>
+        <p><strong>BSc</strong> =E2=80=94 Kuvempu University, 2022</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id=3D"contact">
+      <h2>Contact</h2>
+      <div class=3D"card">
+        <p><strong>Email:</strong> bhoomikabhoomi1401@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href=3D"https://www.linkedin.com/i=
+n/bhoomika-g-r-85378b284" target=3D"_blank">www.linkedin.com/in/bhoomika-g-=
+r-85378b284</a></p>
+        <p><strong>GitHub:</strong> <a href=3D"https://github.com/bhoomikag=
+rgowda" target=3D"_blank">github.com/bhoomikagrgowda</a></p>
+        <p><strong>Phone:</strong> +91 80736 14112</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    =C2=A9 2025 Bhoomika G R | Portfolio
+  </footer>
+
+<!-- Code injected by live-server -->
+
+
+
+</body></html>
+------MultipartBoundary--F56fhs5aMN7hLvecZHMsfbNaAmSer17Hagh15baTqZ----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2") format("woff2"); unicode-range: U+460-=
+52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2") format("woff2"); unicode-range: U+301,=
+ U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2") format("woff2"); unicode-range: U+1F00=
+-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2") format("woff2"); unicode-range: U+370-=
+377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2") format("woff2"); unicode-range: U+102-=
+103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+30=
+3-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa25L7SUc.woff2") format("woff2"); unicode-range: U+100-=
+2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D0=
+0-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,=
+ U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 400; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1ZL7.woff2") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2") format("woff2"); unicode-range: U+460-=
+52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2") format("woff2"); unicode-range: U+301,=
+ U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2") format("woff2"); unicode-range: U+1F00=
+-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2") format("woff2"); unicode-range: U+370-=
+377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2") format("woff2"); unicode-range: U+102-=
+103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+30=
+3-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa25L7SUc.woff2") format("woff2"); unicode-range: U+100-=
+2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D0=
+0-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,=
+ U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 600; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1ZL7.woff2") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2") format("woff2"); unicode-range: U+460-=
+52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2") format("woff2"); unicode-range: U+301,=
+ U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2") format("woff2"); unicode-range: U+1F00=
+-1FFF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2") format("woff2"); unicode-range: U+370-=
+377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2") format("woff2"); unicode-range: U+102-=
+103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+30=
+3-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa25L7SUc.woff2") format("woff2"); unicode-range: U+100-=
+2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D0=
+0-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,=
+ U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Inter; font-style: normal; font-weight: 700; font=
+-display: swap; src: url("https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3i=
+LTeHuS_nVMrMxCp50SjIa1ZL7.woff2") format("woff2"); unicode-range: U+0-FF, U=
++131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+200=
+0-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--F56fhs5aMN7hLvecZHMsfbNaAmSer17Hagh15baTqZ----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-21019e32-4d4a-433a-88ec-46e62c74528f@mhtml.blink
+
+@charset "utf-8";
+
+body { margin: 0px; font-family: Inter, sans-serif; background: rgb(244, 24=
+4, 249); color: rgb(51, 51, 51); line-height: 1.6; }
+
+a { text-decoration: none; color: rgb(108, 99, 255); }
+
+header { text-align: center; padding: 50px 20px; background: linear-gradien=
+t(135deg, rgb(108, 99, 255), rgb(72, 198, 239)); color: white; }
+
+header h1 { margin: 10px 0px; font-size: 36px; }
+
+header p { margin: 5px 0px; font-size: 18px; }
+
+nav { text-align: center; padding: 15px; background: rgb(68, 68, 68); }
+
+nav a { margin: 0px 15px; text-decoration: none; color: white; font-weight:=
+ bold; }
+
+.container { max-width: 1000px; margin: 40px auto; padding: 0px 20px; }
+
+h2 { color: rgb(108, 99, 255); margin-bottom: 20px; text-align: center; }
+
+section { margin-bottom: 40px; }
+
+.card { background: white; padding: 20px; border-radius: 12px; box-shadow: =
+rgba(0, 0, 0, 0.05) 0px 5px 15px; margin-bottom: 20px; transition: transfor=
+m 0.3s; }
+
+.card:hover { transform: translateY(-5px); }
+
+.skills ul { display: flex; flex-wrap: wrap; gap: 10px; padding: 0px; list-=
+style: none; }
+
+.skills li { background: rgb(227, 224, 255); padding: 8px 12px; border-radi=
+us: 20px; font-weight: 600; }
+
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(2=
+80px, 1fr)); gap: 20px; }
+
+.projects img { width: 40px; height: 40px; vertical-align: middle; margin-r=
+ight: 8px; }
+
+.project-tools { font-weight: 600; margin-top: 5px; }
+
+footer { text-align: center; padding: 20px; background: rgb(51, 51, 51); co=
+lor: white; }
+
+footer a { color: rgb(72, 198, 239); text-decoration: none; font-weight: bo=
+ld; }
+------MultipartBoundary--F56fhs5aMN7hLvecZHMsfbNaAmSer17Hagh15baTqZ------

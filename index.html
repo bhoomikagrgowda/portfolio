@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhoomika G R — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family: 'Inter', sans-serif; background: #f4f4f9; color: #333; line-height: 1.6;}
+    a { text-decoration: none; color: #6C63FF; }
+    header { text-align: center; padding: 50px 20px; background: linear-gradient(135deg, #6C63FF, #48c6ef); color: white; }
+    header h1 { margin: 10px 0; font-size: 36px; }
+    header p { margin: 5px 0; font-size: 18px; }
+    nav { text-align: center; padding: 15px; background: #444; }
+    nav a { margin: 0 15px; text-decoration: none; color: white; font-weight: bold; }
+    .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    h2 { color: #6C63FF; margin-bottom: 20px; text-align:center; }
+    section { margin-bottom: 40px; }
+    .card { background:white; padding:20px; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.05); margin-bottom:20px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-5px); }
+    .skills ul { display:flex; flex-wrap:wrap; gap:10px; padding:0; list-style:none; }
+    .skills li { background: #e3e0ff; padding: 8px 12px; border-radius: 20px; font-weight: 600; }
+    .projects { display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:20px; }
+    .projects img { width:40px; height:40px; vertical-align: middle; margin-right:8px; }
+    .project-tools { font-weight:600; margin-top:5px; }
+    footer { text-align:center; padding:20px; background:#333; color:white; }
+    footer a { color: #48c6ef; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Bhoomika G R</h1>
+    <p>Python Developer | QA Tester | SQL Learner</p>
+    <p>
+      <a href="https://www.linkedin.com/in/bhoomika-g-r-85378b284" target="_blank" style="color:white;">LinkedIn</a> | 
+      <a href="https://github.com/bhoomikagrgowda" target="_blank" style="color:white;">GitHub</a>
+    </p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>Hello! I am <strong>Bhoomika G R</strong>, an MCA graduate from Krupanidhi Group of Management (2024) and a BSc graduate from Kuvempu University. 
+        I am passionate about Python programming, QA testing, SQL, cloud, and web development. I enjoy solving real-world problems with code and creating projects that demonstrate my skills. My strengths include time management, quick learning, and adaptability.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Python</li>
+        <li>SQL</li>
+        <li>QA Testing</li>
+        <li>Web Development</li>
+        <li>Git</li>
+        <li>Pandas</li>
+        <li>Scikit-learn</li>
+        <li>Selenium</li>
+        <li>Cloud</li>
+        <li>AWS</li>
+        <li>Django</li>
+      </ul>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Leaf Disease Detection Using ML</h3>
+          <p>Built a machine learning application to identify and classify plant leaf diseases using image data. Improves agricultural outcomes by enabling early disease detection.</p>
+          <p class="project-tools">Tools: Python, Flask, HTML, CSS, CNN, KNN</p>
+        </div>
+        <div class="card">
+          <h3>Forest Fire Prediction (ML)</h3>
+          <p>Developed a system to predict forest fires using temperature, humidity, wind speed, DMC, FMC, and ISI data.</p>
+          <p class="project-tools">Tools: Python, Flask, HTML, CSS, ML Algorithms</p>
+          <a href="https://github.com/bhoomikagrgowda/ForestFIRE.git" target="_blank">View on GitHub</a>
+        </div>
+        <div class="card">
+          <h3>Wind Power Generation Forecasting</h3>
+          <p>Implemented a forecasting model for wind power generation using weather attributes, integrated with a web interface for visualization.</p>
+          <p class="project-tools">Tools: Python, Flask, Pandas, Pickle, SQL, HTML, CSS, ML Algorithms</p>
+          <a href="https://github.com/bhoomikagrgowda/windpowergenerationdataforecasting.git" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="card">
+        <p><strong>MCA</strong> — Krupanidhi Group of Management, 2024</p>
+        <p><strong>BSc</strong> — Kuvempu University, 2022</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Email:</strong> bhoomikabhoomi1401@gmail.com</p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/bhoomika-g-r-85378b284" target="_blank">www.linkedin.com/in/bhoomika-g-r-85378b284</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/bhoomikagrgowda" target="_blank">github.com/bhoomikagrgowda</a></p>
+        <p><strong>Phone:</strong> +91 80736 14112</p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2025 Bhoomika G R | Portfolio
+  </footer>
+
+</body>
+</html>
